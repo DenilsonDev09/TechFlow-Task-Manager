@@ -4,11 +4,13 @@ public class Tarefa {
     private int id;
     private String descricao;
     private boolean concluida;
+    private  String prioridade;
 
     //Construtor usado para criar a tarefa com ID e Descrição
-    public Tarefa(int id, String descricao){
+    public Tarefa(int id, String descricao, String prioridade){
         this.id = id;
         this.descricao = descricao;
+        this.prioridade = prioridade;
         this.concluida = false;
     }
 
@@ -29,6 +31,10 @@ public class Tarefa {
         return concluida;
     }
 
+    public String getPrioridade(){
+        return prioridade;
+    }
+
     //Método para marcar a tarefa como feita.
     public void concluir(){
         this.concluida = true;
@@ -38,6 +44,6 @@ public class Tarefa {
     @Override
     public String toString(){
         String status = concluida ? "[Concluída]" : "[Pendente]";
-        return  id + " - " + descricao + " " + status;
+        return  id + " - " + descricao + " (" + prioridade + ") " + status;
     }
 }

@@ -20,3 +20,8 @@
         *Gestão de Projeto* -> GitHub Projects (Quadro Kanban)
         *Autenticação (CI/CD)* -> GitHub Actions para execução automatizada de teste unitários.
         *Ambiente de Desenvolvimento* -> Intellij
+
+    GESTÃO DE MUDANÇAS:
+        Durante o ciclo de desenvolvimento, indentifiquei a necessidade de priorizar as entregas.
+        Foi adicionado o atributo 'prioridade' á classe 'Tarefa' para atender a essa demanda
+        do cliente.
